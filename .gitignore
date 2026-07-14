@@ -1,0 +1,17 @@
+﻿# Dependencies
+node_modules/
+
+# Runtime / local user data (never commit — may contain private project paths)
+data/*
+!data/.gitkeep
+*.db
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
