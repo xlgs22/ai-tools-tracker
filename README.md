@@ -1,36 +1,77 @@
-# AI Tools Tracker (ToolTracker)
+# ToolTracker · AI Tools Tracker
 
-本地优先的 AI 编程工具管理器：扫描本机已安装的 Cursor / Claude Code / Codex，汇总模型、插件与项目关联，并记录使用历史。
+<p align="center">
+  <img src="docs/screenshots/banner.svg" alt="ToolTracker banner" width="100%"/>
+</p>
 
-> 预览图使用**虚构示例数据**（`demo-api` / `todo-app` / `blog-cms`），不包含任何真实个人项目。
+<p align="center">
+  <strong>本地优先的 AI 编程工具管理器</strong><br/>
+  一键扫描 Cursor / Claude Code / Codex，看清「哪些项目用了哪些 AI 工具」
+</p>
 
-![Demo preview](docs/preview.svg)
+<p align="center">
+  <a href="https://github.com/xlgs22/ai-tools-tracker/stargazers"><img src="https://img.shields.io/github/stars/xlgs22/ai-tools-tracker?style=flat-square" alt="stars"/></a>
+  <a href="https://github.com/xlgs22/ai-tools-tracker/blob/main/LICENSE"><img src="https://img.shields.io/github/license/xlgs22/ai-tools-tracker?style=flat-square" alt="license"/></a>
+  <img src="https://img.shields.io/badge/node-%3E%3D18-brightgreen?style=flat-square" alt="node"/>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-blue?style=flat-square" alt="platform"/>
+  <img src="https://img.shields.io/badge/data-local%20only-orange?style=flat-square" alt="privacy"/>
+</p>
 
-## 功能
+<p align="center">
+  <a href="#-快速开始">快速开始</a> ·
+  <a href="#-功能亮点">功能</a> ·
+  <a href="#-界面预览">预览</a> ·
+  <a href="#-隐私">隐私</a> ·
+  <a href="#-english">English</a>
+</p>
 
-- **一键扫描**：读取本机 Cursor / Claude Code / Codex 配置与项目痕迹
-- **项目管理**：查看各项目关联了哪些 AI 工具
-- **工具档案**：模型、插件、快捷键、CLI 命令集中查看
-- **使用历史**：手动记录「在哪个项目、用什么工具、做了什么」
-- **全局搜索**：跨项目 / 工具快速检索
-- **纯本地**：数据存在本机 SQLite（`sql.js`），默认不上传云端
+---
 
-## 架构
+## 为什么需要它？
 
-```mermaid
-flowchart LR
-  A[本机配置目录] --> B[Scanners]
-  B --> C[Express API]
-  C --> D[SQLite / sql.js]
-  C --> E[Web UI]
-  B --- B1[Cursor]
-  B --- B2[Claude Code]
-  B --- B3[Codex]
-```
+很多人同时用 **Cursor、Claude Code、Codex**。时间一久就会忘记：
 
-## 快速开始
+- 这个项目上次是用哪个工具改的？
+- 本机装了哪些模型 / 插件 / Skill？
+- 最近一周 AI 辅助都在做什么？
 
-**环境**：Node.js 18+
+**ToolTracker** 把这些信息收成一个本地仪表盘：扫描 → 整理 → 记录 → 搜索。  
+数据只存在你自己的电脑上，**默认不上云、不账号登录**。
+
+---
+
+## ✨ 功能亮点
+
+| 能力 | 说明 |
+|------|------|
+| 🔍 **一键扫描** | 读取本机 Cursor / Claude Code / Codex 配置与项目痕迹 |
+| 📁 **项目视图** | 每个项目关联了哪些 AI 工具，一目了然 |
+| 🧰 **工具档案** | 模型、插件、快捷键、CLI 命令集中管理 |
+| 📝 **使用历史** | 快速记录「项目 × 工具 × 任务」 |
+| 🔎 **全局搜索** | 跨项目、跨工具检索 |
+| 🪟 **静默启动** | Windows 下可用 `start.vbs`，不占任务栏 CMD |
+| 🔒 **本地优先** | SQLite（sql.js），零原生编译依赖 |
+
+---
+
+## 🖼 界面预览
+
+> 预览使用**虚构示例数据**（`demo-api` / `todo-app` / `blog-cms` 等），**不包含**任何真实个人项目。
+
+### 仪表盘
+<img src="docs/screenshots/dashboard.svg" alt="Dashboard preview" width="100%"/>
+
+### 工具管理
+<img src="docs/screenshots/tools.svg" alt="Tools preview" width="100%"/>
+
+### 使用历史
+<img src="docs/screenshots/history.svg" alt="History preview" width="100%"/>
+
+---
+
+## 🚀 快速开始
+
+**要求**：Node.js 18+
 
 ```bash
 git clone https://github.com/xlgs22/ai-tools-tracker.git
@@ -39,57 +80,84 @@ npm install
 npm start
 ```
 
-浏览器打开：http://localhost:3456
+浏览器打开：**http://localhost:3456**
 
-### Windows 静默启动（不占任务栏 CMD）
+### Windows 静默启动（推荐）
 
-| 操作 | 文件 |
+| 操作 | 方式 |
 |------|------|
 | 启动 | 双击 `start.vbs`（或 `start.bat`） |
 | 停止 | 双击 `stop.bat` |
 
-## 隐私说明（请先读）
+首次打开是空库；点界面上的 **扫描**，才会导入你本机工具与项目信息。
 
-本工具会**只读扫描**本机常见配置目录，例如：
+---
 
-- `~/.cursor`
-- `~/.claude`
-- `~/.codex`
-- Windows 下 Cursor 用户设置目录
+## 🏗 架构
 
-并可能把**项目路径、项目名、插件名、模型名**写入本地数据库 `data/tracker.db`。
+```mermaid
+flowchart LR
+  subgraph Local["本机"]
+    A1["~/.cursor"]
+    A2["~/.claude"]
+    A3["~/.codex"]
+  end
+  Local --> S["Scanners"]
+  S --> API["Express API"]
+  API --> DB[("SQLite / sql.js")]
+  API --> UI["Web UI"]
+```
 
-承诺与限制：
+技术栈：Node.js · Express · sql.js · 原生前端（无构建步骤）
 
-- 数据默认保存在本机，应用本身不向作者或第三方上报
-- **请勿**把你的 `data/`、`*.db`、扫描导出 JSON 提交到公开仓库（仓库已默认忽略）
-- 扫描结果可能包含你不愿公开的工作目录名；截图 / Issue / PR 前请自行打码或使用虚构名称
-- Claude Code 扫描若发现 Token，界面侧仅保留脱敏前缀展示，仍建议勿截图配置页
+---
 
-## 开源仓库刻意不包含的内容
+## 🔒 隐私
 
-- 真实本机扫描结果 / 项目列表
-- 运行时数据库
-- 日志文件
+本工具会**只读**扫描本机常见配置目录，并可能把项目名、路径、插件名写入本地 `data/tracker.db`。
 
-首次启动会在本地自动创建空库；点「扫描」后才会出现你自己机器上的数据。
+- ✅ 默认本地存储，不向作者或第三方上报  
+- ✅ 仓库**不包含**真实扫描结果与数据库  
+- ⚠️ 发 Issue / PR / 截图前，请打码真实路径与项目名  
+- ⚠️ Token 仅显示为 `(configured)`，仍请勿公开配置页截图  
 
-## 技术栈
+本地数据目录已被 `.gitignore` 忽略，请勿手动提交 `data/`。
 
-- Node.js + Express
-- sql.js（SQLite，无原生编译依赖）
-- 原生前端（HTML / CSS / JS）
+---
 
-## 贡献
+## 🤝 贡献
 
-欢迎提 Issue / PR：新扫描器、UI 改进、文档、多语言等。
+欢迎 PR：新扫描器（Windsurf / Cline / Trae…）、UI、文档、多语言。
 
-贡献前请确认：
+提交前请确认：
 
-1. 不提交个人 `data/`、截图中的真实项目名/路径
-2. 示例一律使用虚构名称（如 `demo-api`）
-3. 说明测试环境（Windows / macOS / Linux）
+1. 不包含个人 `data/` 或真实项目截图  
+2. 文档示例只用虚构名称  
+3. 注明测试系统（Windows / macOS / Linux）
 
-## License
+---
 
-[MIT](LICENSE)
+## 📄 License
+
+[MIT](LICENSE) — 可自由使用、修改、分发。
+
+如果这个项目对你有用，欢迎 ⭐ Star，让更多人发现它。
+
+---
+
+## 🇬🇧 English
+
+**ToolTracker** is a **local-first** dashboard for AI coding tools.
+
+- Scan **Cursor / Claude Code / Codex** configs on your machine  
+- See which tools are linked to which projects  
+- Keep a lightweight usage history  
+- No cloud account — data stays in local SQLite  
+
+```bash
+npm install && npm start
+# → http://localhost:3456
+```
+
+UI previews above use **fictional** sample projects only (`demo-api`, `todo-app`, `blog-cms`).  
+MIT licensed. Contributions welcome.

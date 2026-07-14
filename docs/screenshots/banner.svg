@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#162033"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="980" cy="160" r="180" fill="#1d4ed8" opacity="0.18"/>
+  <circle cx="1100" cy="420" r="220" fill="#0891b2" opacity="0.12"/>
+  <text x="72" y="250" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700">ToolTracker</text>
+  <text x="72" y="310" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26">Local-first manager for AI coding tools</text>
+  <text x="72" y="360" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20">Scan · Organize · Record · Search</text>
+  <rect x="72" y="400" width="420" height="48" rx="10" fill="url(#accent)"/>
+  <text x="100" y="431" fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600">Cursor · Claude Code · Codex</text>
+  <rect x="720" y="140" width="480" height="440" rx="18" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="720" y="140" width="140" height="440" rx="18" fill="#111827"/>
+  <text x="748" y="190" fill="#e2e8f0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">ToolTracker</text>
+  <rect x="740" y="220" width="100" height="28" rx="6" fill="#2563eb"/>
+  <text x="756" y="239" fill="#fff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Dashboard</text>
+  <text x="756" y="280" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Projects</text>
+  <text x="756" y="312" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Tools</text>
+  <text x="756" y="344" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">History</text>
+  <rect x="880" y="180" width="120" height="56" rx="10" fill="#1e293b"/>
+  <text x="896" y="206" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">Projects</text>
+  <text x="896" y="228" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">4</text>
+  <rect x="1014" y="180" width="120" height="56" rx="10" fill="#1e293b"/>
+  <text x="1030" y="206" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">Tools</text>
+  <text x="1030" y="228" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">3</text>
+  <rect x="880" y="260" width="254" height="70" rx="10" fill="#1e293b"/>
+  <text x="896" y="290" fill="#e2e8f0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">demo-api</text>
+  <text x="896" y="312" fill="#38bdf8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">Cursor · Claude Code</text>
+  <rect x="880" y="344" width="254" height="70" rx="10" fill="#1e293b"/>
+  <text x="896" y="374" fill="#e2e8f0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">todo-app</text>
+  <text x="896" y="396" fill="#38bdf8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">Codex</text>
+  <rect x="880" y="428" width="254" height="70" rx="10" fill="#1e293b"/>
+  <text x="896" y="458" fill="#e2e8f0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">blog-cms</text>
+  <text x="896" y="480" fill="#38bdf8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">Cursor</text>
+  <text x="72" y="660" fill="#64748b" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Open source · MIT · Runs fully on your machine</text>
+</svg>

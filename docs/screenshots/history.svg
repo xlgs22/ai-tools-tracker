@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#0b1220"/>
+  <rect width="220" height="720" fill="#111827"/>
+  <text x="28" y="48" fill="#f1f5f9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">ToolTracker</text>
+  <text x="40" y="135" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">êhØ</text>
+  <text x="40" y="175" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">yî¡</text>
+  <text x="40" y="215" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">åw¡</text>
+  <rect x="16" y="238" width="188" height="40" rx="8" fill="#2563eb"/>
+  <text x="40" y="263" fill="#fff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">(†ò</text>
+  <text x="40" y="310" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">h@"</text>
+  <text x="250" y="52" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">(†ò</text>
+  <text x="250" y="80" fill="#64748b" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">°Uyî × åw × û¡</text>
+  <rect x="250" y="110" width="980" height="560" rx="14" fill="#1e293b" stroke="#334155"/>
+  <text x="280" y="155" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">öô</text>
+  <text x="430" y="155" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">yî</text>
+  <text x="610" y="155" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">åw</text>
+  <text x="780" y="155" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">û¡</text>
+  <line x1="270" y1="175" x2="1200" y2="175" stroke="#334155"/>
+  <text x="280" y="220" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">2026-07-14 10:20</text>
+  <text x="430" y="220" fill="#e2e8f0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">demo-api</text>
+  <text x="610" y="220" fill="#38bdf8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Cursor</text>
+  <text x="780" y="220" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">refactor auth middleware</text>
+  <text x="280" y="280" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">2026-07-14 09:05</text>
+  <text x="430" y="280" fill="#e2e8f0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">todo-app</text>
+  <text x="610" y="280" fill="#38bdf8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Codex</text>
+  <text x="780" y="280" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">add filter by status</text>
+  <text x="280" y="340" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">2026-07-13 21:40</text>
+  <text x="430" y="340" fill="#e2e8f0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">blog-cms</text>
+  <text x="610" y="340" fill="#38bdf8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Claude Code</text>
+  <text x="780" y="340" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">generate SEO meta tags</text>
+  <text x="280" y="400" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">2026-07-13 16:12</text>
+  <text x="430" y="400" fill="#e2e8f0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">shop-demo</text>
+  <text x="610" y="400" fill="#38bdf8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Cursor</text>
+  <text x="780" y="400" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">fix cart checkout edge case</text>
+  <text x="280" y="460" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">2026-07-12 11:30</text>
+  <text x="430" y="460" fill="#e2e8f0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">notes-kit</text>
+  <text x="610" y="460" fill="#38bdf8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Claude Code</text>
+  <text x="780" y="460" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">write unit tests for parser</text>
+  <text x="280" y="620" fill="#64748b" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">* Fictional sample records for documentation</text>
+</svg>

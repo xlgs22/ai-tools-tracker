@@ -1,12 +1,31 @@
 {
   "name": "ai-tools-tracker",
   "version": "1.0.0",
-  "description": "追踪 AI 编程工具在各项目中的使用记录",
+  "description": "Local-first tracker for Cursor / Claude Code / Codex across your projects",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xlgs22/ai-tools-tracker.git"
+  },
+  "keywords": [
+    "ai",
+    "cursor",
+    "claude-code",
+    "codex",
+    "devtools",
+    "sqlite",
+    "local-first"
+  ],
+  "author": "xlgs22",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/xlgs22/ai-tools-tracker/issues"
+  },
+  "homepage": "https://github.com/xlgs22/ai-tools-tracker#readme",
   "dependencies": {
     "express": "^4.21.0",
     "sql.js": "^1.12.0"
