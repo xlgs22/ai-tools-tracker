@@ -1,7 +1,7 @@
 # ToolTracker · AI Tools Tracker
 
 <p align="center">
-  <img src="docs/screenshots/banner.svg" alt="ToolTracker banner" width="100%"/>
+  <img src="docs/screenshots/banner.png" alt="ToolTracker banner" width="100%"/>
 </p>
 
 <p align="center">
